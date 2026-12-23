@@ -1,5 +1,26 @@
 [
   {
+    "version": "0.5.0",
+    "label": "0.5 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.5.0.exe",
+    "size": 58573791,
+    "sha256": "43006decf184936268d047aaba0892f78069ac7070e4f3f6b472dc96e6a5a90c",
+    "notes": [
+      "Spela på riktiga banor! 492 kända och nordiska 18-hålsbanor följer med, bland annat Augusta National, Pebble Beach, Old Course i St Andrews och Falsterbo. Fler världsdelar hämtas inifrån programmet när de är klara.",
+      "Banorna är byggda av riktiga kartor: greener, bunkrar, vatten, höjdskillnader och skogen där den står i verkligheten. Grenar bromsar bollen och stammar studsar den.",
+      "Ljud för träff, studs, grenar, stammar, sand, vatten, hål och publik. Går att ändra under fliken Ljud.",
+      "Helt ny grafik, bollspår, en kamera som följer bollen och en infoskärm efter varje slag.",
+      "Spela upp till sex personer med egna bollfärger, tee, handicap, mulligan och scorekort. Det syns tydligt vems tur det är, vem som är näst och vilken klubba som passar.",
+      "Spelformer: slagspel, poängbogey, matchspel, skins, bästboll och scramble i lag.",
+      "Pausa en runda och fortsätt senare. Den sparas efter varje slag.",
+      "Träna ett hål: högerklicka på kartan för att flytta bollen och slå samma slag om och om igen.",
+      "Spelare sparas med klubblängder, spridning, utveckling och rundor, och kan delas som fil. Topplistor för varje bana.",
+      "Vind, temperatur och olika snabba greener och fairways.",
+      "Inställningar (I) för bild, skärm, kamera, puttning, underlag och enheter. Alla slag kan sparas till Excel (E)."
+    ]
+  },
+  {
     "version": "0.4.1",
     "label": "0.4.1 beta",
     "date": "2026-12-23",
