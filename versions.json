@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.4.1",
+    "label": "0.4.1 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.4.1.exe",
+    "size": 25035588,
+    "sha256": "d630ddc2ffe555056d5012f14032a71e4beb5f691535e820e7e60db096a5cc85",
+    "notes": [
+      "Säkrare anslutning till R10: programmet märker när R10 stängs av eller tappar kontakten, och ansluter igen av sig självt.",
+      "Hittar även en R10 som redan är kopplad till datorn men inte syns i sökningen.",
+      "Om en gammal parning krånglar går den att göra om från menyn (B)."
+    ]
+  },
+  {
     "version": "0.4.0",
     "label": "0.4 beta",
     "date": "2026-12-23",
