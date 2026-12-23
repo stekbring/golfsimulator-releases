@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.6.0",
+    "label": "0.6 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.6.0.exe",
+    "size": 64094989,
+    "sha256": "06fc27f5310bbd21914d2b885365f7c3920820dc5fb4dfd029a38ae7084ca02f",
+    "notes": [
+      "Nytt, klassigare utseende och en startskärm där du väljer spelläge och spelare. Esc pausar i stället för att stänga programmet. Efter slaget visas backspinn och sidospinn.",
+      "Över 8 500 banor till från hela världen. Tryck på Hämta i banvalet, sedan fungerar de utan internet.",
+      "Spela ett enda hål tillsammans: closest to pin, longest drive eller slagspel, till exempel på tolfte hålet på Augusta. Välj Ett hål i banvalet.",
+      "Bollen kan landa på ett grannhål och spelas därifrån. Hamnar den på fel green får du en fri dropp bredvid.",
+      "Out of bounds följer banans verkliga gräns, med vita pinnar.",
+      "Tydligare skillnad mellan fairway, ruff och vildvuxet gräs. Bollen ligger bland riktiga strån, och sanden får spår och gropar.",
+      "Stenar i skogen och längs vattnet, som bollen studsar hårt mot. Finare bark och nya studsljud.",
+      "Första 9 och sista 9 har fått tydligare knappar, och handicapet räknas efter just de nio hålen."
+    ]
+  },
+  {
     "version": "0.5.1",
     "label": "0.5.1 beta",
     "date": "2026-12-23",
