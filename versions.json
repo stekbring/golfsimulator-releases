@@ -1,0 +1,53 @@
+[
+  {
+    "version": "0.3.1",
+    "label": "0.3.1 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.3.1.exe",
+    "size": 24922164,
+    "sha256": "3d39d868f3cad9b1b65273fbdc7867ef691b224badb13e06e3b7751c40c78105",
+    "notes": [
+      "Uppdateringskollen läser nu versionerna från rätt plats. Från och med den här versionen kan programmet uppdatera sig självt."
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "label": "0.3 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.3.0.exe",
+    "size": 24922689,
+    "sha256": "233ab7795bb29907456f4421996265853ec98fe78ebc52ad8898eab5fdefe649",
+    "notes": [
+      "Minigames för upp till sex spelare: closest to pin, longest drive och golfdart.",
+      "Tydlig visning av vem som slår och vem som står näst på tur, med längd till pin.",
+      "Karta ovanifrån: hovra för avstånd och klicka för att sikta.",
+      "Ångra senaste slaget i ett spel.",
+      "Installationsprogram med genväg på skrivbordet.",
+      "Den automatiska uppdateringen fungerar inte i den här versionen. Installera 0.3.1 eller senare för hand."
+    ]
+  },
+  {
+    "version": "0.2.0",
+    "label": "0.2 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-0.2.zip",
+    "size": 34390035,
+    "sha256": "2e5dedde561a279d3f4e48cc4abd985188c5dbcc32d4226d2d22cdf71aefd421",
+    "notes": [
+      "Anslutning till Garmin R10 via Bluetooth.",
+      "Metriska enheter som standard, valbara var för sig för längd, sida, höjd, bollfart och klubbfart."
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "label": "0.1 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-0.1.zip",
+    "size": 33981782,
+    "sha256": "0f842014f94e189d1b339c9e7f64fbe0cba87f9f46d973bcec20a80bf716280a",
+    "notes": [
+      "Första versionen: driving range i 3D med uträknad bollflykt, studs och rull.",
+      "Simulerade slag med tio klubbor och lista över de senaste slagen."
+    ]
+  }
+]
