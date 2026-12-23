@@ -1,0 +1,44 @@
+[
+ {
+  "file": "brittiska-oarna.dat",
+  "title": "Storbritannien och Irland",
+  "courses": 1022,
+  "size": 16817244,
+  "sha256": "682f4dc3ed9228ad7a7f4d9987c1a23ba17f04ed34d625282022dcaf6c928da8"
+ },
+ {
+  "file": "europa.dat",
+  "title": "Övriga Europa",
+  "courses": 725,
+  "size": 15163763,
+  "sha256": "94b5b85957008d3f31c60b88e9e3f11865d71d07049ec049747c81554a4990a8"
+ },
+ {
+  "file": "nordamerika-nordost.dat",
+  "title": "Nordamerika, nordöstra",
+  "courses": 2692,
+  "size": 61436184,
+  "sha256": "db285c6923f4ffd55e847ecef8e8d50d6ea8cc949ecdee56aaaf5909c69acf88"
+ },
+ {
+  "file": "nordamerika-sydost.dat",
+  "title": "Nordamerika, sydöstra",
+  "courses": 1178,
+  "size": 36391254,
+  "sha256": "653ec2f48355a837ea34e326412f997015fdeb7e6e3fb21e2726d12c9f86c9c0"
+ },
+ {
+  "file": "nordamerika-vast.dat",
+  "title": "Nordamerika, västra",
+  "courses": 2275,
+  "size": 52963604,
+  "sha256": "50eb0ef48a6664f4a03694d4b46d11c9ca05d94f5b0cdda4210ccfb6b1fc203c"
+ },
+ {
+  "file": "ovriga-varlden.dat",
+  "title": "Asien, Oceanien, Afrika och Sydamerika",
+  "courses": 621,
+  "size": 12234808,
+  "sha256": "a9f3139f3fb7c424dfb2d6a8086d7d8ac05e331a3dac7f8403962b3df91de44c"
+ }
+]
