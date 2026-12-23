@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.4.0",
+    "label": "0.4 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.4.0.exe",
+    "size": 25030327,
+    "sha256": "4d851bd0b707aa45408fb717f135ed2c16d1904816d78bf6dad62371d3a833ce",
+    "notes": [
+      "R10 ansluts inifrån programmet. Tryck på B, se vilka Bluetooth-enheter som finns i närheten och klicka på din R10 för att para ihop och ansluta.",
+      "En liten lampa visar hela tiden om R10 är redo för slag, eller varför den inte är det.",
+      "Kortare fördröjning från slag till bild: mätvärdena används så fort de kommer, och Windows ombeds om en snabbare Bluetooth-länk.",
+      "Bollfysiken klarar nu lutning, olika underlag, vatten och träd. Det märks när banorna kommer i nästa version.",
+      "Fler klubbor att välja: 5-trä, 4-järn, GW och LW.",
+      "Anslutningen är testad mot en simulerad R10, men ännu inte mot en riktig. Berätta gärna hur det går."
+    ]
+  },
+  {
     "version": "0.3.1",
     "label": "0.3.1 beta",
     "date": "2026-12-23",
@@ -35,6 +51,8 @@
     "sha256": "2e5dedde561a279d3f4e48cc4abd985188c5dbcc32d4226d2d22cdf71aefd421",
     "notes": [
       "Anslutning till Garmin R10 via Bluetooth.",
+      "Raden längst ner visar om R10 är ansluten och redo för slag.",
+      "Anslutningen är bara testad mot en simulerad R10, inte mot en riktig.",
       "Metriska enheter som standard, valbara var för sig för längd, sida, höjd, bollfart och klubbfart."
     ]
   },
@@ -47,6 +65,9 @@
     "sha256": "0f842014f94e189d1b339c9e7f64fbe0cba87f9f46d973bcec20a80bf716280a",
     "notes": [
       "Första versionen: driving range i 3D med uträknad bollflykt, studs och rull.",
+      "Flaggor och greener på 50 till 250 meter.",
+      "Visar carry, total längd, sida, höjd, bollfart, klubbfart, smash, utgångsvinkel, startriktning, spinn, spinnaxel och landningsvinkel.",
+      "Kameran kan följa bollen.",
       "Simulerade slag med tio klubbor och lista över de senaste slagen."
     ]
   }
