@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.6.2",
+    "label": "0.6.2 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.6.2.exe",
+    "size": 64105888,
+    "sha256": "a1a61df69b956f7131ac5b640935315747ceaae676c1c41b03e3a44edcd556b9",
+    "notes": [
+      "Sikta genom att hålla in var som helst i bilden och dra åt sidan. Dubbelklicka för att gå tillbaka till det föreslagna siktet.",
+      "Siktet går också att dra på kartan, åt alla håll. Kameran, längderna och den föreslagna klubban följer med medan du drar.",
+      "Rätt logga på skrivbordet även för den som uppdaterar."
+    ]
+  },
+  {
     "version": "0.6.1",
     "label": "0.6.1 beta",
     "date": "2026-12-23",
