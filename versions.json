@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.6.1",
+    "label": "0.6.1 beta",
+    "date": "2026-12-23",
+    "file": "Golfsimulator-Setup-0.6.1.exe",
+    "size": 64100910,
+    "sha256": "edc3d797f5b155aece3109d7eed9759ef3deb9a176c9e8496e4df5d82f79555b",
+    "notes": [
+      "Bollen flyger, studsar och rullar mer som i verkligheten. Den är jämförd med mätningar från Trackman, vindtunnel och filmade nedslag på riktigt gräs.",
+      "Mycket backspinn kan dra tillbaka bollen på green. Greenernas fart följer stimpmetern: 8, 10 eller 12 fot.",
+      "Slagkortet visar om R10 har mätt spinnet eller bara uppskattat det.",
+      "Mjukare ton bakom texten i spelet. Infon efter slaget är större och ligger vid sidan. Den går att flytta till mitten i inställningarna.",
+      "Ljusare skog, för mörka projektorer."
+    ]
+  },
+  {
     "version": "0.6.0",
     "label": "0.6 beta",
     "date": "2026-12-23",
