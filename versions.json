@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.9.1",
+    "label": "0.9.1 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.9.1.exe",
+    "size": 90413615,
+    "sha256": "1fa1f07cd41a3bcc38fef2d1155f3087aa7cf7d8f872d4c303f0574113dab2af",
+    "notes": [
+      "Projektorläget är ombyggt efter foton av en riktig duk: himlen bränner inte ut, och gräs, klippränder och kartan är tydligare. Slå på det i inställningarna under Bild.",
+      "Projektorläget har egna reglage för ljusstyrka, kontrast och färgmättnad, så bilden på datorn ändras inte.",
+      "Resultat under par står i vitt på en röd platta i ställningen, och pilarna på greenen är ljusare."
+    ],
+    "notes_en": [
+      "Projector mode is rebuilt from photos of a real screen: the sky no longer washes out, and grass, mowing stripes and the map are clearer. Turn it on in the settings under Picture.",
+      "Projector mode has its own brightness, contrast and saturation, so the picture on the computer does not change.",
+      "Scores under par are white on a red plate in the standings, and the arrows on the green are brighter."
+    ]
+  },
+  {
     "version": "0.9.0",
     "label": "0.9 beta",
     "date": "2026-12-24",
