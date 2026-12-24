@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.1",
+    "label": "0.8.1 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.1.exe",
+    "size": 86089999,
+    "sha256": "f68c675af014c02793ed3f2102945b4504f943e6a5f323350a00d8466c8ab7ac",
+    "notes": [
+      "Spela mot datorn eller mot din egen bästa runda på banan. Datorn kan ligga på din nivå, vara proffs eller ha handicap 0 till 36.",
+      "Serie med kompisarna: poäng över flera rundor och en tabell. Ny bana och nya deltagare går bra varje gång. Den finns under Turnering."
+    ],
+    "notes_en": [
+      "Play against the computer or against your own best round on the course. The computer can be at your level, a tour pro or have a handicap from 0 to 36.",
+      "Series with your friends: points over several rounds and a table. A new course and new players are fine every time. You find it under Tournament."
+    ]
+  },
+  {
     "version": "0.8.0",
     "label": "0.8 beta",
     "date": "2026-12-24",
