@@ -1,5 +1,39 @@
 [
   {
+    "version": "0.7.1",
+    "label": "0.7.1 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.7.1.exe",
+    "size": 85558644,
+    "sha256": "c3d246a7e3afdbdcac72da675aa9cf8083824246c0e93119a773c6f5a4cd81ec",
+    "notes": [
+      "Favoritbanor: varje bana i Spela bana och Öva har en stjärna, och favoriterna ligger överst i listan.",
+      "Uppvidinge GK har längder och index från klubbens scorekort på alla 18 hål.",
+      "Flaggan flyttas mellan rundorna: fram, mitten, bak eller slumpad. Det väljs under Fler val.",
+      "Vunna slag på scorekortet visar var du vinner och förlorar slag, jämfört med ditt handicap eller ett proffs.",
+      "Träden har finare löv och barr och ritas till ungefär halva kostnaden, så bilden flyter lättare.",
+      "Himmel, träd och stränder speglas i vattnet från grafiknivån Hög.",
+      "Två nya grafiknivåer för starka grafikkort: Extrem och Maximal. Den som hette Ultra heter nu Mycket hög. Automatisk provar en gång till när en bana öppnas och går ner om banan är tung.",
+      "Bunkrar och greener behåller formen på långt håll, och översikten i banvalet ser ut som ett flygfoto.",
+      "Snabb träning: siffrorna i hörnet låg över kartan på en vanlig projektor. Nu flyttar sig kartan undan.",
+      "Märkena där tidigare slag stannat på rangen är små på nära håll i stället för stora vita plattor.",
+      "Rättat: ett helt hål kunde någon gång bli mörkt, som om allt låg i skugga."
+    ],
+    "notes_en": [
+      "Favourite courses: every course in Play course and Practise has a star, and the favourites are at the top of the list.",
+      "Uppvidinge GK has lengths and stroke indexes from the club's scorecard on all 18 holes.",
+      "The flag moves between rounds: front, middle, back or random. Choose under More options.",
+      "Strokes gained on the scorecard shows where you gain and lose strokes, compared with your handicap or a professional.",
+      "Trees have finer leaves and needles and take about half the work to draw, so the picture runs more smoothly.",
+      "Sky, trees and shores are reflected in the water from the graphics level High.",
+      "Two new graphics levels for powerful graphics cards: Extreme and Maximum. The one called Ultra is now Very high. Automatic checks once more when a course opens and steps down if the course is heavy.",
+      "Bunkers and greens keep their shape at long range, and the overview in the course menu looks like an aerial photo.",
+      "Quick practice: the numbers in the corner covered the map on an ordinary projector. Now the map moves out of the way.",
+      "The marks where earlier shots stopped on the range are small up close instead of large white discs.",
+      "Fixed: a whole hole could occasionally turn dark, as if everything were in shadow."
+    ]
+  },
+  {
     "version": "0.7.0",
     "label": "0.7 beta",
     "date": "2026-12-24",
