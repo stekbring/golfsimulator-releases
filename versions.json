@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.8.0",
+    "label": "0.8 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.0.exe",
+    "size": 86074559,
+    "sha256": "6c6df7a76d7bdc727d3d8af34b9598d41efa883ebac03b8dbb2992d07da71024",
+    "notes": [
+      "Turneringar: spela The Masters, PGA Championship, U.S. Open eller The Open över 72 hål mot ett startfält, eller gör en egen med valfria banor och hål. Går att pausa och fortsätta en annan dag.",
+      "Varje spelare väljer egen tee direkt i banvalet. Banans riktiga tees och färger används när de är kända, annars svart, gul och röd med svart längst bak.",
+      "Flygturen över hålet visar längden från varje tee i teens färg, och flaggans plats på greenen är tydligt markerad.",
+      "Fairway har fått synligt gräs med djup, som ruffen men kortare.",
+      "Öva inspel från slumpade avstånd.",
+      "Kluriga lägen: sex svåra slag på valfri bana, ett försök på varje och 0 till 100 poäng.",
+      "Banorna för 2026 års majors har samma längder och par som i tävlingarna. Två ombyggda hål på Royal Birkdale är ungefärliga.",
+      "Greener vid branta slänter lutar inte längre för mycket."
+    ],
+    "notes_en": [
+      "Tournaments: play The Masters, PGA Championship, U.S. Open or The Open over 72 holes against a field, or make your own with any courses and holes. Pause and continue another day.",
+      "Each player chooses their own tee right in the course menu. The course's real tees and colours are used when known, otherwise black, yellow and red with black furthest back.",
+      "The flight over the hole shows the length from each tee in its colour, and the position of the flag on the green is clearly marked.",
+      "Fairways have visible grass with depth, like the rough but shorter.",
+      "Practise approach shots from random distances.",
+      "Trouble shots: six difficult shots on any course, one attempt at each and 0 to 100 points.",
+      "The courses of the 2026 majors have the same lengths and pars as in the championships. Two rebuilt holes at Royal Birkdale are approximate.",
+      "Greens next to steep banks no longer slope too much."
+    ]
+  },
+  {
     "version": "0.7.1",
     "label": "0.7.1 beta",
     "date": "2026-12-24",
