@@ -1,0 +1,58 @@
+[
+ {
+  "file": "brittiska-oarna.dat",
+  "title": "Storbritannien och Irland",
+  "courses": 1022,
+  "size": 37930741,
+  "sha256": "684cb8e34fbb6993a67254ecdf8eb328c1148b9d03a37a71015fd3a72fe3100f"
+ },
+ {
+  "file": "europa.dat",
+  "title": "Övriga Europa",
+  "courses": 725,
+  "size": 35454671,
+  "sha256": "caf5a7a5b408c5ce434078aa7f2948fed9f3ba67b603dd9453c4bc42d59fa657"
+ },
+ {
+  "file": "nordamerika-nordost.dat",
+  "title": "Nordamerika, nordöstra",
+  "courses": 1498,
+  "size": 76856636,
+  "sha256": "07c4b6078cc99c27f4bb1516532ac1a2596f3cc979d9bbc48145256b91a02ee0"
+ },
+ {
+  "file": "nordamerika-sjoarna.dat",
+  "title": "Nordamerika, Stora sjöarna",
+  "courses": 1194,
+  "size": 56378874,
+  "sha256": "60c686ec5bba74781b8381e52f9470e81827b0d09106a7faaecb79472a040df5"
+ },
+ {
+  "file": "nordamerika-sydost.dat",
+  "title": "Nordamerika, sydöstra",
+  "courses": 1178,
+  "size": 76959336,
+  "sha256": "a842ea1a3b7395e113bce41a188ff122657643c57b34a1c7017548e3af119add"
+ },
+ {
+  "file": "nordamerika-mitten.dat",
+  "title": "Nordamerika, mitten",
+  "courses": 933,
+  "size": 50688590,
+  "sha256": "a517136b73a4edd16482182ba04f9b6aea3946fb11c56e3c48e53573299a0865"
+ },
+ {
+  "file": "nordamerika-vast.dat",
+  "title": "Nordamerika, västra",
+  "courses": 1342,
+  "size": 75368027,
+  "sha256": "9eeb0f87000b490700c7b59d3b19f35a17857aea769547ff0cb512f8ee6155dc"
+ },
+ {
+  "file": "ovriga-varlden.dat",
+  "title": "Asien, Oceanien, Afrika och Sydamerika",
+  "courses": 621,
+  "size": 21082684,
+  "sha256": "1a57d35e245c31322bfea92010183ebfe6766beb0bda339820f054b20a906a6a"
+ }
+]

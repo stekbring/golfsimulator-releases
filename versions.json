@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.6.3",
+    "label": "0.6.3 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.6.3.exe",
+    "size": 79242299,
+    "sha256": "8cb74fab6ed820ffe79151ae4e6238e20d46deb348bb2fb144ccd3033549de36",
+    "notes": [
+      "Riktiga höjder. Nästan alla banor har fått laserskannade höjder, så backar, kullar och upphöjda greener ligger som i verkligheten. De svenska kommer från Lantmäteriet. Har du hämtat fler banor: tryck på Hämta i banvalet en gång till.",
+      "Höjdskillnaden syns innan du slår: under avståndet till siktet, vid längden till flaggan och på kartan. Till exempel +10 m när det går uppför.",
+      "Introfilm: en flygtur över banan och varje hål innan du slår. Klicka eller tryck mellanslag för att hoppa över, eller stäng av den i inställningarna.",
+      "Banvalet visar en detaljerad bild av hela banan med skog, höjder och hålnummer.",
+      "Snabb träning på rangen: kameran står kvar och en ny boll ligger klar direkt. De viktigaste siffrorna visas i ett hörn, och du väljer själv vilka.",
+      "Klicka på ett tidigare slag i listan på rangen för att se allt om det, spela upp det igen eller ta bort det ur snittet.",
+      "Sök efter uppdateringar i Om, utan att starta om. Där och i rutan om en ny version går det att läsa vad som är nytt.",
+      "Siktet vrids mjukt utan hack, och stränder och bunkrar vid vatten ligger rätt."
+    ],
+    "notes_en": [
+      "Real elevation. Almost every course now uses laser-scanned heights, so hills and raised greens lie as they do in real life. If you have downloaded more courses, press Get in the course menu once more.",
+      "See the height difference before you hit: below the distance to your aim, next to the distance to the flag and on the map. For example +10 m when you play uphill.",
+      "Intro film: a flight over the course and each hole before you hit. Click or press space to skip it, or turn it off in the settings.",
+      "The course menu shows a detailed picture of the whole course with forest, terrain and hole numbers.",
+      "Quick practice on the range: the camera stays and a new ball is ready at once. The key numbers are shown in a corner, and you choose which ones.",
+      "Click an earlier shot in the list on the range to see everything about it, replay it or leave it out of the average.",
+      "Check for updates under About, without restarting. You can read what's new there and in the update window.",
+      "Aiming turns smoothly, and shores and bunkers by the water are in the right place."
+    ]
+  },
+  {
     "version": "0.6.2",
     "label": "0.6.2 beta",
     "date": "2026-12-23",
@@ -10,6 +38,11 @@
       "Sikta genom att hålla in var som helst i bilden och dra åt sidan. Dubbelklicka för att gå tillbaka till det föreslagna siktet.",
       "Siktet går också att dra på kartan, åt alla håll. Kameran, längderna och den föreslagna klubban följer med medan du drar.",
       "Rätt logga på skrivbordet även för den som uppdaterar."
+    ],
+    "notes_en": [
+      "Aim by holding anywhere in the picture and dragging sideways. Double-click to go back to the suggested aim.",
+      "The aim can also be dragged on the map, in every direction. The camera, distances and suggested club follow as you drag.",
+      "The right icon on the desktop, also after an update."
     ]
   },
   {
