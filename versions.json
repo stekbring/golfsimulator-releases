@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.9.2",
+    "label": "0.9.2 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.9.2.exe",
+    "size": 90409415,
+    "sha256": "e17f3feda15b26b35a5c37f18c0df1ac2bcb86968b238b6750962250adf0d1ae",
+    "notes": [
+      "Knapparna under en runda går att trycka på överallt. Förut låg en osynlig text från flygturen i vägen för Meny, Scorekort och Till mobilen.",
+      "Alla knappar är lättare att träffa: det räcker att klicka strax utanför texten."
+    ],
+    "notes_en": [
+      "Buttons during a round respond wherever you click them. Before, invisible text from the flyover blocked Menu, Scorecard and To phone.",
+      "All buttons are easier to hit: clicking just outside the text is enough."
+    ]
+  },
+  {
     "version": "0.9.1",
     "label": "0.9.1 beta",
     "date": "2026-12-24",
