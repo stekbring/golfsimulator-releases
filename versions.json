@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.2",
+    "label": "0.8.2 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.2.exe",
+    "size": 86097434,
+    "sha256": "e4d444cc998140df757ed3ec7122d68fdcf40287b3976441facff76e68204845",
+    "notes": [
+      "Höjdkurvorna på kartan är tunnare och svagare, och styrkan går att ändra i inställningarna.",
+      "Knappen Höjder (H) färglägger höjderna på fairway och green: blått är lägst och orange högst."
+    ],
+    "notes_en": [
+      "The contour lines on the map are thinner and fainter, and their strength can be changed in the settings.",
+      "The Heights button (H) colours the heights on the fairway and green: blue is lowest and orange highest."
+    ]
+  },
+  {
     "version": "0.8.1",
     "label": "0.8.1 beta",
     "date": "2026-12-24",
