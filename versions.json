@@ -1,5 +1,31 @@
 [
   {
+    "version": "0.9.0",
+    "label": "0.9 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.9.0.exe",
+    "size": 90405361,
+    "sha256": "c6f4bc03be0cf9c75156131c7d660378468a4e3b4b6ded718efb84a276e11162",
+    "notes": [
+      "Lampan för R10 visar rätt läge. Förut kunde den visa Mäter eller Räknar fast ingen hade slagit.",
+      "R10:s batterinivå syns bredvid Redo. Den går att stänga av i inställningarna under Bollmätare.",
+      "Före slaget står det hur mycket bollfart och spinn du får behålla från ruff, bunker och andra underlag. Det går att stänga av i inställningarna under Underlag.",
+      "Den föreslagna klubban från djup ruff och greenbunker är inte längre för kort.",
+      "Bollen följer lutningen på greenerna som i verkligheten: den bryter mer och rullar längre nedför.",
+      "Bollen är vit från början och skild från spelarens färg. Bollens färg väljs på spelarsidan. Spelare som hade vit färg får en ledig färg första gången.",
+      "Uppvidinge har fairway hela vägen på hål 2, 6, 8 och 9, och runt alla greener."
+    ],
+    "notes_en": [
+      "The R10 light shows the right status. Before, it could show Measuring or Calculating when nobody had hit a shot.",
+      "The battery level of the R10 is shown next to Ready. You can turn it off in the settings under Launch monitor.",
+      "Before the shot you can see how much ball speed and spin you keep from rough, bunkers and other lies. You can turn it off in the settings under Lie.",
+      "The suggested club from deep rough and greenside bunkers is no longer too short.",
+      "The ball follows the slope of the greens as in real life: it breaks more and rolls further downhill.",
+      "The ball is white by default and separate from the player's colour. Choose the ball colour on the player page. Players who were white get a free colour the first time.",
+      "Uppvidinge now has fairway all the way on holes 2, 6, 8 and 9, and around every green."
+    ]
+  },
+  {
     "version": "0.8.9",
     "label": "0.8.9 beta",
     "date": "2026-12-24",
