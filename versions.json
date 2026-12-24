@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.8.5",
+    "label": "0.8.5 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.5.exe",
+    "size": 86109439,
+    "sha256": "38e7319c3d98d294a5f2f8689289a156f8b3409e344ae663ed72c145df7ea6e5",
+    "notes": [
+      "Banbilden i banvalet kommer mycket snabbare, och den enkla bilden visas inte längre först.",
+      "Hålens nummer täcker inte varandra på banor där hålen spelas två gånger, till exempel Uppvidinge.",
+      "Rutan med banans namn visas bara när namnet inte får plats i listan."
+    ],
+    "notes_en": [
+      "The course picture in the course menu appears much faster, and the simple picture is no longer shown first.",
+      "The hole numbers no longer cover each other on courses where the holes are played twice, such as Uppvidinge.",
+      "The box with the course name is only shown when the name does not fit in the list."
+    ]
+  },
+  {
     "version": "0.8.4",
     "label": "0.8.4 beta",
     "date": "2026-12-24",
