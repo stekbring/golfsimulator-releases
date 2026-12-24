@@ -1,5 +1,37 @@
 [
   {
+    "version": "0.7.0",
+    "label": "0.7 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.7.0.exe",
+    "size": 79472563,
+    "sha256": "cbcbef5b56fd0cfe38e39588134f3108214bed092cc7af458ecc523ec69ee22f",
+    "notes": [
+      "Egen bag: klicka i vilka klubbor varje spelare har, på sidan Spelare. Bara de föreslås i spelet och visas i statistiken.",
+      "Slagen från R10 kommer fram säkrare. Ett fel som fick ungefär vart 256:e slag att försvinna är rättat, och slaget visas snabbare.",
+      "Nytt minispel, Mål på duken: mål visas på din riktiga duk och du siktar på dem med riktiga slag. Mät upp duken en gång och slå fem provslag.",
+      "Nya minispel: Boule, där man slår ut en målboll och sedan försöker hamna närmast, och Precisionstest med tolv slag mot sex avstånd och ett betyg från 0 till 100.",
+      "Fliken Öva i Spela bana: välj hål, slå från tee eller 200, 150, 100 och 50 meter, samma slag igen eller spela vidare.",
+      "Pilar visar hur greenen lutar, kartan har höjdkurvor och zoomar in på inspelen.",
+      "Ställningen visas mellan slagen, som på tv, och scorekortet har statistik med fairwayträffar, greenträffar, puttar och pliktslag.",
+      "Varje spelare kan ha en egen bild, och de andras slaglängder står vid deras namn. Kartan går att flytta och ändra storlek på.",
+      "Uppvidinge GK och Vetlanda GK finns med, med klubbarnas egna tees. Uppvidinge spelas två varv, med andra tees på varv två.",
+      "Kartan ser ut som ett flygfoto, klubbikonerna är nya och tees är plana."
+    ],
+    "notes_en": [
+      "Your own bag: choose which clubs each player has, on the Players page. Only those are suggested in the game and shown in the statistics.",
+      "Shots from the R10 arrive more reliably. A fault that made about one shot in 256 disappear is fixed, and the shot is shown faster.",
+      "New minigame, Targets on the screen: targets appear on your real screen and you aim at them with real shots. Measure the screen once and hit five test shots.",
+      "New minigames: Boule, where you hit out a jack and then try to finish closest, and Accuracy test with twelve shots at six distances and a score from 0 to 100.",
+      "The Practise tab in Play course: choose holes, hit from the tee or from 200, 150, 100 and 50 metres, repeat the shot or play on.",
+      "Arrows show how the green slopes, and the map has contour lines and zooms in on approach shots.",
+      "The standings are shown between shots, as on TV, and the scorecard has statistics with fairways hit, greens in regulation, putts and penalties.",
+      "Each player can have a picture, and the others' shot distances are shown by their names. The map can be moved and resized.",
+      "Uppvidinge GK and Vetlanda GK are included, with the clubs' own tees. Uppvidinge is played twice around, from other tees the second time.",
+      "The map looks like an aerial photo, the club icons are new and tees are level."
+    ]
+  },
+  {
     "version": "0.6.3",
     "label": "0.6.3 beta",
     "date": "2026-12-24",
