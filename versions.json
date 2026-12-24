@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.4",
+    "label": "0.8.4 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.4.exe",
+    "size": 86110953,
+    "sha256": "6cb8d815d919c820a7f4a43c7f72d0029be929f36949af9d3e077afcf94f2f78",
+    "notes": [
+      "Klippränderna på fairway följer varje hål, även i svängar. Det syns också på kartan och i banöversikten, och varje green har rutor i en enda riktning.",
+      "Banbilden i banvalet fyller hela rutan, och hav och sjöar fortsätter utanför banan. Hålens nummer är mindre och sitter mitt på hålen."
+    ],
+    "notes_en": [
+      "The mowing stripes on the fairways follow each hole, also around bends. You can see it on the map and in the course overview too, and each green has its squares in a single direction.",
+      "The course picture in the course menu fills the whole frame, and seas and lakes continue outside the course. The hole numbers are smaller and sit in the middle of the holes."
+    ]
+  },
+  {
     "version": "0.8.3",
     "label": "0.8.3 beta",
     "date": "2026-12-24",
