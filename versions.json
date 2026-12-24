@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.3",
+    "label": "0.8.3 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.3.exe",
+    "size": 86096899,
+    "sha256": "ba5a6fcc805d99a5776f83d0b51ec57c29ac8ce06da7cb9e67e20e1a52c50dd3",
+    "notes": [
+      "Pilarna på greenen är mindre och diskretare. Storleken går att ändra i inställningarna.",
+      "Kartan zoomar in på greenen när du ligger nära, så att flaggan och lutningen syns tydligare. Pilarna visas bara på kartan när den är inzoomad."
+    ],
+    "notes_en": [
+      "The arrows on the green are smaller and more discreet. Their size can be changed in the settings.",
+      "The map zooms in on the green when you are close, so that the flag and the slope are easier to see. The arrows are only shown on the map when it is zoomed in."
+    ]
+  },
+  {
     "version": "0.8.2",
     "label": "0.8.2 beta",
     "date": "2026-12-24",
