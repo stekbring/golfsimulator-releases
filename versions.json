@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.8.6",
+    "label": "0.8.6 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.6.exe",
+    "size": 86174950,
+    "sha256": "91d9305706de0863842f7efe04fc0f0c5652144537e1e6e9998cfcd32ccba779",
+    "notes": [
+      "Hämta banor för ett land i taget. Välj landet i banvalet, eller tryck på Hämta fler banor för att se alla länder.",
+      "Sökningen visar även banor som inte finns på datorn. Tryck på Hämta banan så går den att spela direkt.",
+      "Uppvidinge har fått stenmurar som bollen studsar mot, damm och diken, de stora ekarna och häcken.",
+      "Klicka på banbilden för att öppna den stort. Banans namn står under bilden, och en sökning utan träffar visar ingen gammal bana.",
+      "Menyerna ligger still när man byter flik, turnering eller spelform. Siffrorna för bildhastighet täcker inte menyerna.",
+      "I en egen turnering räcker det att välja en bana när alla rundor spelas på samma."
+    ],
+    "notes_en": [
+      "Get courses for one country at a time. Choose the country in the course menu, or press Get more courses to see all countries.",
+      "The search also shows courses that are not on the computer. Press Get this course and you can play it right away.",
+      "Uppvidinge now has stone walls the ball bounces off, the pond and ditches, the big oaks and the hedge.",
+      "Click the course picture to open it large. The course name is shown below the picture, and a search without results no longer shows an old course.",
+      "The menus stay still when you change tab, tournament or format. The frame rate numbers no longer cover the menus.",
+      "In your own tournament you only choose one course when all rounds are played on the same one."
+    ]
+  },
+  {
     "version": "0.8.5",
     "label": "0.8.5 beta",
     "date": "2026-12-24",
