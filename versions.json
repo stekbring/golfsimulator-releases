@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.9",
+    "label": "0.8.9 beta",
+    "date": "2026-12-24",
+    "file": "Golfsimulator-Setup-0.8.9.exe",
+    "size": 90391162,
+    "sha256": "7a7dc3f53100e875a816de83ed3a0ec521b813634bdee7fb7942ff65a05623fe",
+    "notes": [
+      "Slaget tar slut direkt när bollen har stannat på en lutande green. Förut kunde det ta upp till 25 sekunder.",
+      "Bilden hackar inte till när banor blir klara att spela medan en runda pågår."
+    ],
+    "notes_en": [
+      "The shot now ends as soon as the ball stops on a sloping green. Before, it could take up to 25 seconds.",
+      "The picture no longer stutters when courses finish downloading during a round."
+    ]
+  },
+  {
     "version": "0.8.8",
     "label": "0.8.8 beta",
     "date": "2026-12-24",
