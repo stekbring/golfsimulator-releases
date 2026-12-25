@@ -1,5 +1,27 @@
 [
   {
+    "version": "0.9.6",
+    "label": "0.9.6 beta",
+    "date": "2026-12-25",
+    "file": "Golfsimulator-Setup-0.9.6.exe",
+    "size": 90433100,
+    "sha256": "bdd7617eaa1c6a84673b52fcbd83381cc4321809f7d8b01c10a734d34a6a276e",
+    "notes": [
+      "Ställningen på banan visar resultatet med handicap i en vit ruta, med röd text för minus, och slagen mot par bredvid.",
+      "Wedgar efter gradtal, 46° till 64°, går att lägga i bagen tillsammans med PW, GW, SW och LW.",
+      "Välj svenska eller engelska redan när du installerar.",
+      "Valen på startskärmen står tydligare isär.",
+      "Fortsätt på startskärmen byter språk direkt."
+    ],
+    "notes_en": [
+      "The standings on the course show the score with handicap in a white box, with red figures under par, and strokes against par beside it.",
+      "Wedges by loft, 46° to 64°, can be added to the bag alongside PW, GW, SW and LW.",
+      "Choose Swedish or English when you install.",
+      "The choices on the start screen are spaced further apart.",
+      "Continue on the start screen changes language at once."
+    ]
+  },
+  {
     "version": "0.9.5",
     "label": "0.9.5 beta",
     "date": "2026-12-25",
