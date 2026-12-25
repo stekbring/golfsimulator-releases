@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.9.8",
+    "label": "0.9.8 beta",
+    "date": "2026-12-25",
+    "file": "Golfsimulator-Setup-0.9.8.exe",
+    "size": 90450516,
+    "sha256": "da082ec2ba4ecf1818719e0bf9562f480e8746af8294d86e9eec95841a3451b8",
+    "notes": [
+      "Kameran är lugnare bland träden, och slår du innan infoskärmen är borta glider den mjukt in i det nya slaget.",
+      "Låga slag ur branta bunkerkanter flyger, i stället för att rulla iväg.",
+      "Mindre hack första gången infon efter slaget och boule visas.",
+      "Projektorläget börjar på värden som är utprovade på duk. Dina egna värden ändras inte."
+    ],
+    "notes_en": [
+      "The camera is calmer among the trees, and if you hit before the shot info is gone it glides smoothly into the new shot.",
+      "Low shots from steep bunker edges fly instead of rolling away.",
+      "Less stutter the first time the shot info and boule are shown.",
+      "Projector mode starts with values tried out on a real screen. Your own values are not changed."
+    ]
+  },
+  {
     "version": "0.9.7",
     "label": "0.9.7 beta",
     "date": "2026-12-25",
