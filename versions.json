@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.9.9",
+    "label": "0.9.9 beta",
+    "date": "2026-12-25",
+    "file": "Golfsimulator-Setup-0.9.9.exe",
+    "size": 90447405,
+    "sha256": "5ba64c4a29aa66d7ab2075db1c694db29998d28bb323d85785f43ec327f39a43",
+    "notes": [
+      "Windows visar namn och version på programmets alla delar."
+    ],
+    "notes_en": [
+      "Windows shows the name and version of every part of the program."
+    ]
+  },
+  {
     "version": "0.9.8",
     "label": "0.9.8 beta",
     "date": "2026-12-25",
