@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.9.4",
+    "label": "0.9.4 beta",
+    "date": "2026-12-25",
+    "file": "Golfsimulator-Setup-0.9.4.exe",
+    "size": 90426985,
+    "sha256": "6ef7bf1d450ccec336c40fca88b3da2845f394f48be090dedba08f612352b74f",
+    "notes": [
+      "Programmet vilar när du använder något annat, så att datorn inte arbetar i onödan. Ett slag väcker det direkt. Det går att stänga av i inställningarna under Bild.",
+      "Säger till vid start om datorns grafikkort inte används.",
+      "Uppvidinge: sjuans och nians tees och fairways ligger rätt, med gångvägar, björken som siktmärke och skyddsnätet vid åttans tee. Alla tees ligger på sina riktiga platser, på båda varven.",
+      "Loggan visas även när du söker efter Golfsimulator i Windows."
+    ],
+    "notes_en": [
+      "The program rests while you use something else, so the computer does not work for nothing. A shot wakes it at once. You can turn it off in the settings under Picture.",
+      "Tells you at start if the computer's graphics card is not being used.",
+      "Uppvidinge: tees and fairways on holes 7 and 9 are in the right place, with walkways, the aiming birch and the safety net by the 8th tee. All tees are in their real positions, on both rounds of nine.",
+      "The logo also shows when you search for Golfsimulator in Windows."
+    ]
+  },
+  {
     "version": "0.9.3",
     "label": "0.9.3 beta",
     "date": "2026-12-25",
