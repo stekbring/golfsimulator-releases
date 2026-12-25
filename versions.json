@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.9.7",
+    "label": "0.9.7 beta",
+    "date": "2026-12-25",
+    "file": "Golfsimulator-Setup-0.9.7.exe",
+    "size": 90438889,
+    "sha256": "458ea9e6bf7e02c02b897d8343da13077768018986606aa811fb66d01cbf947a",
+    "notes": [
+      "Infon efter slaget kan visas olika länge på banan och på rangen. Det ställs in under Efter slaget.",
+      "I boule zoomar kartan in till bollen och målbollen, och allas bollar syns.",
+      "Namnen från boule ligger inte kvar på skärmen när man går vidare.",
+      "Startas programmet en gång till kommer fönstret som redan är öppet fram, i stället för att ett till öppnas."
+    ],
+    "notes_en": [
+      "The info after a shot can stay up for different lengths of time on the course and on the range. Set it under After the shot.",
+      "In boule the map zooms in on the ball and the target ball, and everyone's balls are shown.",
+      "Names from boule no longer stay on the screen when you move on.",
+      "Starting the program again brings up the window that is already open instead of opening a second one."
+    ]
+  },
+  {
     "version": "0.9.6",
     "label": "0.9.6 beta",
     "date": "2026-12-25",
