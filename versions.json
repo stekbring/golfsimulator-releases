@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.9.10",
+    "label": "0.9.10 beta",
+    "date": "2026-12-26",
+    "file": "Golfsimulator-Setup-0.9.10.exe",
+    "size": 90451556,
+    "sha256": "2058d1128d8f487396fbef3ed9b59cfd7c2bee8607b62a45f36b90439f721f01",
+    "notes": [
+      "Siktet går mot flaggan när du är inom 40 m från greenen. Avståndet ändras med ett reglage i inställningarna under Banspel, och det går att stänga av."
+    ],
+    "notes_en": [
+      "The aim goes to the flag when you are within 40 m of the green. Change the distance with a slider in the settings under Course play, or turn it off."
+    ]
+  },
+  {
     "version": "0.9.9",
     "label": "0.9.9 beta",
     "date": "2026-12-25",
