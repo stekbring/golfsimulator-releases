@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.9.12",
+    "label": "0.9.12 beta",
+    "date": "2026-12-27",
+    "file": "Golfsimulator-Setup-0.9.12.exe",
+    "size": 90553041,
+    "sha256": "fc1037d6076a5ce9f525a923c78cc1ebd812344391f98d866c1a0ceb9e614243",
+    "notes": [
+      "Mot datorn ser du slutet av varje slag och vad det gav. Slår du under tiden går ditt slag före. Går att ändra till hela slaget eller bara texten i inställningarna under Banspel.",
+      "Kartan har rundade hörn och en rad överst med namnet på banan, spelet eller turneringen. Båda går att ändra i inställningarna under Skärm.",
+      "Ny bakgrund på startskärmen: en golfbana med sjö, skogsklädda höjder och gamla ekar. Går att byta tillbaka till rangen i inställningarna under Skärm.",
+      "Träd svävar inte längre i luften på startskärmen och rangen när man har öppnat en bana."
+    ],
+    "notes_en": [
+      "Against the computer you see the end of each shot and what it gave. If you hit meanwhile, your shot goes first. Change it to the whole shot or only the text in the settings under Course play.",
+      "The map has rounded corners and a line at the top with the name of the course, game or tournament. Both can be changed in the settings under Screen.",
+      "New start screen background: a golf course with a lake, wooded hills and old oaks. Switch back to the range in the settings under Screen.",
+      "Trees no longer float in the air on the start screen and the range after a course has been opened."
+    ]
+  },
+  {
     "version": "0.9.11",
     "label": "0.9.11 beta",
     "date": "2026-12-26",
