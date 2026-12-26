@@ -54,5 +54,12 @@
   "courses": 621,
   "size": 21082684,
   "sha256": "1a57d35e245c31322bfea92010183ebfe6766beb0bda339820f054b20a906a6a"
+ },
+ {
+  "file": "tillagg.dat",
+  "title": "Nya och rättade banor",
+  "courses": 1,
+  "size": 69459,
+  "sha256": "d1bbc03fd79a57150c17f12249748c4b0f1eb9a7c1071890373e84f8491ea46d"
  }
 ]
