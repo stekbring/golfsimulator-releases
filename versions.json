@@ -1,5 +1,25 @@
 [
   {
+    "version": "0.9.11",
+    "label": "0.9.11 beta",
+    "date": "2026-12-26",
+    "file": "Golfsimulator-Setup-0.9.11.exe",
+    "size": 90531125,
+    "sha256": "60e05fdf79c1204b30d23f5c67cfadfc7183a5f14060ac3adb4b42adf1975e2f",
+    "notes": [
+      "Startskärmen säger till när banor har lagts till eller rättats i arkivet. Det går att stänga av i inställningarna under Banspel.",
+      "En rättad bana hämtas med en knapp under Spela bana och ersätter den gamla. Det behövs ingen ny version av programmet.",
+      "Ramkvilla GK följer med.",
+      "Alla tees har markeringar i sin egen färg, en på varsin sida av bollen. De går att stänga av i inställningarna under Banspel."
+    ],
+    "notes_en": [
+      "The start screen tells you when courses have been added or corrected in the archive. You can turn it off in the settings under Course play.",
+      "Get a corrected course with one button under Play a course. It replaces the old one, and no new version of the program is needed.",
+      "Ramkvilla GK is included.",
+      "Every tee has markers in its own colour, one on each side of the ball. You can turn them off in the settings under Course play."
+    ]
+  },
+  {
     "version": "0.9.10",
     "label": "0.9.10 beta",
     "date": "2026-12-26",
