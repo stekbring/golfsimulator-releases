@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.9.13",
+    "label": "0.9.13 beta",
+    "date": "2026-12-27",
+    "file": "Golfsimulator-Setup-0.9.13.exe",
+    "size": 90554472,
+    "sha256": "5f189d3f3a86dfd653ce11921fca388c2ffd6ed83deeb10005de11fb4fbc1e9b",
+    "notes": [
+      "Infon efter slaget på banan visar vem som slår härnäst, hur långt det är kvar och vilken klubba som passar. Går att stänga av i inställningarna under Efter slaget."
+    ],
+    "notes_en": [
+      "The info after a shot on the course shows who hits next, the distance left and the club that fits. Turn it off in the settings under After the shot."
+    ]
+  },
+  {
     "version": "0.9.12",
     "label": "0.9.12 beta",
     "date": "2026-12-27",
