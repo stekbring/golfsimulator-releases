@@ -1,7 +1,37 @@
 [
   {
+    "version": "0.9.15",
+    "label": "0.9.15 beta",
+    "beta": true,
+    "date": "2026-12-30",
+    "file": "Golfsimulator-Setup-0.9.15.exe",
+    "size": 91323185,
+    "sha256": "e63cde40cb3e5512c6d6ded26d95e4faf4250a1feba2e6a1125d1bbfe7ede0d4",
+    "notes": [
+      "Rangen visar klubban och bollträffen efter slaget: klubblad, svingbana, träffvinkel och tempo. På banan står de som siffror.",
+      "Kontrollfönster på datorskärmen medan spelet visas på projektorn: stor karta att sikta i, klubbor och knappar, eller en spegling av hela spelbilden. Slås på under Inställningar, Skärm.",
+      "Fler kommandon i konsolen: r10 data visar allt som R10 skickar, replay spelar upp slaget igen även i ultrarapid, och trace följer bollen hela vägen. Lägg egna kommandon på en tangent med bind, eller gör egna med alias.",
+      "Skriv report och vad som hände i konsolen, så skickas en felrapport direkt med bild och logg. Utan internet sparas den och skickas av sig själv. Rapporten säger också var i spelet du var.",
+      "Kommandot undo tar bort ett felmätt slag även på rangen, och export sparar alla slag i en fil för Excel, nu med klubbans vinklar.",
+      "Betauppdateringar går att välja under Utvecklare i inställningarna. På säger till även om betor, av ger bara stabila versioner. Före 1.0 är alla versioner betor och kommer till alla.",
+      "Vinklar under en grad visar höger eller vänster även på svenska, och övningssidan får plats på engelska."
+    ],
+    "notes_en": [
+      "The range shows the club and the impact after each shot: club face, club path, attack angle and tempo. On the course they are shown as numbers.",
+      "Control window on the computer screen while the game is on the projector: a large map to aim on, clubs and buttons, or a mirror of the whole game. Turn it on under Settings, Screen.",
+      "More console commands: r10 data shows everything the R10 sends, replay plays the shot again, in slow motion too, and trace follows the ball all the way. Put your own commands on a key with bind, or make your own with alias.",
+      "Type report and what happened in the console, and a bug report is sent right away with a picture and the log. Without internet it is saved and sent by itself. The report also says where in the game you were.",
+      "The undo command removes a misread shot on the range too, and export saves all shots in a file for Excel, now with the club angles.",
+      "Beta updates can be chosen under Developer in the settings. On also tells you about betas, off gives only stable versions. Before 1.0 all versions are betas and go to everyone.",
+      "Angles below one degree show right or left in Swedish too, and the practice page fits in English."
+    ],
+    "portable": "Golfsimulator-Portable.zip",
+    "portable_size": 103383773
+  },
+  {
     "version": "0.9.14",
     "label": "0.9.14 beta",
+    "beta": true,
     "date": "2026-12-30",
     "file": "Golfsimulator-Setup-0.9.14.exe",
     "size": 91228550,
@@ -55,13 +85,12 @@
       "New names are saved as soon as you click on, and only shots that stop within a metre are saved as close to the hole.",
       "Uppvidinge now has the big rock on the ninth, the moose sign behind the fifth green, the clubhouse and the car park, and the ball bounces off them. The greens are slower and the fairways slightly faster.",
       "Ramkvilla has new trees, ditches and a new out of bounds line on the ninth. Red stakes show the penalty areas on the second, fifth and seventh, and if you end up in the water you drop inside them."
-    ],
-    "portable": "Golfsimulator-Portable.zip",
-    "portable_size": 103289762
+    ]
   },
   {
     "version": "0.9.13",
     "label": "0.9.13 beta",
+    "beta": true,
     "date": "2026-12-27",
     "file": "Golfsimulator-Setup-0.9.13.exe",
     "size": 90554472,
@@ -76,6 +105,7 @@
   {
     "version": "0.9.12",
     "label": "0.9.12 beta",
+    "beta": true,
     "date": "2026-12-27",
     "file": "Golfsimulator-Setup-0.9.12.exe",
     "size": 90553041,
@@ -96,6 +126,7 @@
   {
     "version": "0.9.11",
     "label": "0.9.11 beta",
+    "beta": true,
     "date": "2026-12-26",
     "file": "Golfsimulator-Setup-0.9.11.exe",
     "size": 90531125,
@@ -116,6 +147,7 @@
   {
     "version": "0.9.10",
     "label": "0.9.10 beta",
+    "beta": true,
     "date": "2026-12-26",
     "file": "Golfsimulator-Setup-0.9.10.exe",
     "size": 90451556,
@@ -130,6 +162,7 @@
   {
     "version": "0.9.9",
     "label": "0.9.9 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.9.exe",
     "size": 90447405,
@@ -144,6 +177,7 @@
   {
     "version": "0.9.8",
     "label": "0.9.8 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.8.exe",
     "size": 90450516,
@@ -164,6 +198,7 @@
   {
     "version": "0.9.7",
     "label": "0.9.7 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.7.exe",
     "size": 90438889,
@@ -184,6 +219,7 @@
   {
     "version": "0.9.6",
     "label": "0.9.6 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.6.exe",
     "size": 90433100,
@@ -206,6 +242,7 @@
   {
     "version": "0.9.5",
     "label": "0.9.5 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.5.exe",
     "size": 90427688,
@@ -222,6 +259,7 @@
   {
     "version": "0.9.4",
     "label": "0.9.4 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.4.exe",
     "size": 90426985,
@@ -242,6 +280,7 @@
   {
     "version": "0.9.3",
     "label": "0.9.3 beta",
+    "beta": true,
     "date": "2026-12-25",
     "file": "Golfsimulator-Setup-0.9.3.exe",
     "size": 90406205,
@@ -258,6 +297,7 @@
   {
     "version": "0.9.2",
     "label": "0.9.2 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.9.2.exe",
     "size": 90409415,
@@ -274,6 +314,7 @@
   {
     "version": "0.9.1",
     "label": "0.9.1 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.9.1.exe",
     "size": 90413615,
@@ -292,6 +333,7 @@
   {
     "version": "0.9.0",
     "label": "0.9 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.9.0.exe",
     "size": 90405361,
@@ -318,6 +360,7 @@
   {
     "version": "0.8.9",
     "label": "0.8.9 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.9.exe",
     "size": 90391162,
@@ -334,6 +377,7 @@
   {
     "version": "0.8.8",
     "label": "0.8.8 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.8.exe",
     "size": 90387889,
@@ -350,6 +394,7 @@
   {
     "version": "0.8.7",
     "label": "0.8.7 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.7.exe",
     "size": 90356062,
@@ -366,6 +411,7 @@
   {
     "version": "0.8.6",
     "label": "0.8.6 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.6.exe",
     "size": 86174950,
@@ -390,6 +436,7 @@
   {
     "version": "0.8.5",
     "label": "0.8.5 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.5.exe",
     "size": 86109439,
@@ -408,6 +455,7 @@
   {
     "version": "0.8.4",
     "label": "0.8.4 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.4.exe",
     "size": 86110953,
@@ -424,6 +472,7 @@
   {
     "version": "0.8.3",
     "label": "0.8.3 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.3.exe",
     "size": 86096899,
@@ -440,6 +489,7 @@
   {
     "version": "0.8.2",
     "label": "0.8.2 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.2.exe",
     "size": 86097434,
@@ -456,6 +506,7 @@
   {
     "version": "0.8.1",
     "label": "0.8.1 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.1.exe",
     "size": 86089999,
@@ -472,6 +523,7 @@
   {
     "version": "0.8.0",
     "label": "0.8 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.8.0.exe",
     "size": 86074559,
@@ -500,6 +552,7 @@
   {
     "version": "0.7.1",
     "label": "0.7.1 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.7.1.exe",
     "size": 85558644,
@@ -534,6 +587,7 @@
   {
     "version": "0.7.0",
     "label": "0.7 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.7.0.exe",
     "size": 79472563,
@@ -566,6 +620,7 @@
   {
     "version": "0.6.3",
     "label": "0.6.3 beta",
+    "beta": true,
     "date": "2026-12-24",
     "file": "Golfsimulator-Setup-0.6.3.exe",
     "size": 79242299,
@@ -594,6 +649,7 @@
   {
     "version": "0.6.2",
     "label": "0.6.2 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.6.2.exe",
     "size": 64105888,
@@ -612,6 +668,7 @@
   {
     "version": "0.6.1",
     "label": "0.6.1 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.6.1.exe",
     "size": 64100910,
@@ -627,6 +684,7 @@
   {
     "version": "0.6.0",
     "label": "0.6 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.6.0.exe",
     "size": 64094989,
@@ -645,6 +703,7 @@
   {
     "version": "0.5.1",
     "label": "0.5.1 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.5.1.exe",
     "size": 58718155,
@@ -660,6 +719,7 @@
   {
     "version": "0.5.0",
     "label": "0.5 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.5.0.exe",
     "size": 58573791,
@@ -681,6 +741,7 @@
   {
     "version": "0.4.1",
     "label": "0.4.1 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.4.1.exe",
     "size": 25035588,
@@ -694,6 +755,7 @@
   {
     "version": "0.4.0",
     "label": "0.4 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.4.0.exe",
     "size": 25030327,
@@ -710,6 +772,7 @@
   {
     "version": "0.3.1",
     "label": "0.3.1 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.3.1.exe",
     "size": 24922164,
@@ -721,6 +784,7 @@
   {
     "version": "0.3.0",
     "label": "0.3 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-Setup-0.3.0.exe",
     "size": 24922689,
@@ -737,6 +801,7 @@
   {
     "version": "0.2.0",
     "label": "0.2 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-0.2.zip",
     "size": 34390035,
@@ -751,6 +816,7 @@
   {
     "version": "0.1.0",
     "label": "0.1 beta",
+    "beta": true,
     "date": "2026-12-23",
     "file": "Golfsimulator-0.1.zip",
     "size": 33981782,
