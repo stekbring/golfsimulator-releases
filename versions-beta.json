@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.9.16",
+    "label": "0.9.16 beta",
+    "beta": true,
+    "date": "2026-12-30",
+    "file": "Golfsimulator-Setup-0.9.16.exe",
+    "size": 91474772,
+    "sha256": "b4f2dacd1c92a1d042c79072d5eb3e4ecab1cf6ababdf9324700262e5fba2511",
+    "notes": [
+      "En spelad runda går att ta bort från handicapet i efterhand, för en spelare i taget: öppna rundan i historiken och välj Handicap. Handicapet räknas om direkt, och valet går att ändra tillbaka.",
+      "Bilden av klubban och bollträffen går att visa även på banan. Slå på den i inställningarna under Efter slaget.",
+      "En hög infoskärm på banan täcker inte längre R10-lampan i hörnet.",
+      "Startskärmen vid nyår har svaga smällar och knaster i stället för fågelkvitter så länge fyrverkerierna visas."
+    ],
+    "notes_en": [
+      "A played round can be left out of the handicap afterwards, one player at a time: open the round in the history and choose Handicap. The handicap is recalculated at once, and you can change it back.",
+      "The picture of the club and the impact can now be shown on the course too. Turn it on in the settings under After the shot.",
+      "A tall info card on the course no longer covers the R10 light in the corner.",
+      "The New Year start screen has faint bangs and crackle instead of birdsong while the fireworks are shown."
+    ],
+    "portable": "Golfsimulator-Portable.zip",
+    "portable_size": 103537949
+  },
+  {
     "version": "0.9.15",
     "label": "0.9.15 beta",
     "beta": true,
@@ -24,9 +47,7 @@
       "The undo command removes a misread shot on the range too, and export saves all shots in a file for Excel, now with the club angles.",
       "Beta updates can be chosen under Developer in the settings. On also tells you about betas, off gives only stable versions. Before 1.0 all versions are betas and go to everyone.",
       "Angles below one degree show right or left in Swedish too, and the practice page fits in English."
-    ],
-    "portable": "Golfsimulator-Portable.zip",
-    "portable_size": 103383773
+    ]
   },
   {
     "version": "0.9.14",
