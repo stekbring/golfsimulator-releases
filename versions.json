@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.9.17",
+    "label": "0.9.17 beta",
+    "beta": true,
+    "date": "2026-12-30",
+    "file": "Golfsimulator-Setup-0.9.17.exe",
+    "size": 92443249,
+    "sha256": "5721e46b9e87f521d28db70512f8c1638a2d196b71a8d50d047226ad7b9dfb5e",
+    "notes": [
+      "Topplistorna har fått en prispall för de tre bästa och visar topp 10, med Visa fler. Konstiga slag går att ta bort och lägga tillbaka: tryck på Redigera. Slag där R10 inte såg höjdvinkeln blir inte längre rekord av sig själva.",
+      "Slagen på topplistorna går att se igen: tryck på pilen vid resultatet.",
+      "Slag från tangentbordet räknas inte längre för handicap och topplistor. Vill du räkna rundan ändå slår du på den i historiken, under Handicap.",
+      "Musik på startskärmen. Under Ljud väljer du mellan musiken och fågelkvittret och ställer in musikens volym. Den börjar när nyårsskärmen är borta, den 2 januari."
+    ],
+    "notes_en": [
+      "The leaderboards now have a podium for the top three and show the top 10, with Show more. Odd shots can be removed and put back: press Edit. Shots where the R10 did not see the launch angle no longer become records on their own.",
+      "The shots on the leaderboards can be watched again: press the arrow next to the result.",
+      "Shots from the keyboard no longer count for the handicap and leaderboards. To count the round anyway, turn it on in the history, under Handicap.",
+      "Music on the start screen. Under Sound you choose between the music and birdsong, and set the music volume. It starts once the New Year screen is gone, on January 2."
+    ],
+    "portable": "Golfsimulator-Portable.zip",
+    "portable_size": 104513629
+  },
+  {
     "version": "0.9.16",
     "label": "0.9.16 beta",
     "beta": true,
@@ -18,9 +41,7 @@
       "The picture of the club and the impact can now be shown on the course too. Turn it on in the settings under After the shot.",
       "A tall info card on the course no longer covers the R10 light in the corner.",
       "The New Year start screen has faint bangs and crackle instead of birdsong while the fireworks are shown."
-    ],
-    "portable": "Golfsimulator-Portable.zip",
-    "portable_size": 103537949
+    ]
   },
   {
     "version": "0.9.15",
