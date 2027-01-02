@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.9.20",
+    "label": "0.9.20 beta",
+    "beta": true,
+    "date": "2027-01-02",
+    "file": "Golfsimulator-Setup-0.9.20.exe",
+    "size": 92001140,
+    "sha256": "4b95d624a86dd3c39d7248281cc76a48a76853deb59728eb6d248c91bec30c93",
+    "notes": [
+      "Programmet stannar inte längre till när du öppnar en runda eller ett slag i historiken, öppnar repriserna, öppnar banvalet, söker efter banor, väljer Kluriga lägen, fortsätter en runda eller går tillbaka till startskärmen.",
+      "Rutmönstret på greenen går nu hela vägen ut i kanten. Förut kunde en bit vid kanten få smala, sneda ränder.",
+      "Vattnet har fått en tydlig strandkant av grus, sand och jord, och botten syns där det är grunt. En boll som hamnar i vattnet plaskar och sjunker, i stället för att stanna i kanten. Det gäller även repriser som redan är sparade.",
+      "R10 provar ett annat sätt att ansluta om det första inte svarar."
+    ],
+    "notes_en": [
+      "The program no longer freezes when you open a round or a shot in the history, open the replays, open the course menu, search for courses, choose Trouble spots, resume a round or return to the start screen.",
+      "The mowing pattern on the green now reaches all the way to the edge. Part of the edge could show thin, slanted stripes before.",
+      "Water now has a clear shoreline of gravel, sand and soil, and the bottom shows where it is shallow. A ball that ends up in the water splashes and sinks instead of stopping at the edge. This also applies to replays you have already saved.",
+      "The R10 tries another way to connect if the first one does not respond."
+    ],
+    "portable": "Golfsimulator-Portable.zip",
+    "portable_size": 104081887
+  },
+  {
     "version": "0.9.19",
     "label": "0.9.19 beta",
     "beta": true,
@@ -36,9 +59,7 @@
       "See how long the R10 battery will last, next to the percentage. Turn it on in the settings under Launch monitor.",
       "Everything in the settings that can be turned on and off has its own console command, such as batterypercentage false. Type settings to see them all.",
       "Under Players, Graph shows how the handicap has gone up and down, with a point for every round that counts. Point at one to see the round and click to open it. Choose All players to compare everyone in the same graph."
-    ],
-    "portable": "Golfsimulator-Portable.zip",
-    "portable_size": 104055864
+    ]
   },
   {
     "version": "0.9.18",
