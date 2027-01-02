@@ -1,5 +1,46 @@
 [
   {
+    "version": "0.9.19",
+    "label": "0.9.19 beta",
+    "beta": true,
+    "date": "2027-01-02",
+    "file": "Golfsimulator-Setup-0.9.19.exe",
+    "size": 91980454,
+    "sha256": "0a865d7393c104da4a31003eb1cebf947dd3d5eea8f073e71275650e0070a58d",
+    "notes": [
+      "Tryck på ett hål i den stora bilden av banan, så zoomar den in på hålet: höjdkurvor, pinnar vid 100, 150 och 200 meter, längden från varje tee, höjden från tee till green, och greenen i närbild med lutning och pilar. Peka på hålet för att mäta avstånd. Samma bild öppnas från ett hål i scorekortet, även under en runda.",
+      "Kontrollfönstret på datorskärmen har ett tredje läge, Hålet: hålet som spelas i stor bild med allas bollar, siktet, bollens väg medan den flyger och hur långt var och en har kvar. Klicka på hålet för att sikta.",
+      "Felrapporter kommer fram snabbare, och även när datorns klocka går fel.",
+      "R10 ansluter snabbare, både vid start och om kontakten tappas mitt i en runda.",
+      "Klippränderna på fairway följer nu hela hålet utan att byta riktning eller smälta ihop med grannhålets, i spelet, på kartan, i banöversikten och i historiken.",
+      "När en brant backe ligger i vägen i närspelet visas den från sidan, med vinkeln som krävs för att slå över. Rutan visar också mått för längd, höjd och hur högt över slaget går, även i bunkrar. Går att stänga av i inställningarna under Skärm.",
+      "Slag, studsar, rullning, träd, sten, sand, vatten och bollen i koppen har nu riktiga inspelade ljud. Trä och hybrid, wedge, chipp och putt låter var för sig.",
+      "Bollspåret följer bollen hela vägen, genom studsar och rullning, tills den ligger still.",
+      "Bilden hackar inte längre till när nästa hål börjar.",
+      "Rundans statistik är lättare att läsa: rundan och dina tidigare rundor står i varsin kolumn, med procent bredvid antalet träffar. Hela raden under banans namn i historiken syns nu, även vem som vann.",
+      "Se hur länge R10:s batteri räcker, bredvid procenten. Slås på i inställningarna under Bollmätare.",
+      "Allt i inställningarna som går att slå av och på har ett eget kommando i konsolen, till exempel batterypercentage false. Skriv settings för att se alla.",
+      "Under Spelare visar Graf hur handicapet har gått upp och ner, med en punkt för varje runda som räknas. Peka på en punkt för att se rundan och klicka för att öppna den. Välj Alla spelare för att jämföra er i samma graf."
+    ],
+    "notes_en": [
+      "Press a hole in the large picture of the course to zoom in on it: contour lines, markers at 100, 150 and 200 metres, the length from each tee, the height from tee to green, and a close-up of the green with its slope and arrows. Point at the hole to measure distances. The same picture opens from a hole in the scorecard, also during a round.",
+      "The control window on the computer screen has a third mode, The hole: the hole being played in a large picture with every ball, the aim, the path of the ball in flight and how far each player has left. Click the hole to aim.",
+      "Bug reports arrive faster, even when the computer's clock is wrong.",
+      "The R10 connects faster, both at startup and if the connection is lost during a round.",
+      "The mowing stripes on the fairway now follow the whole hole without changing direction or blending into the next hole, in the game, on the map, in the course overview and in the history.",
+      "When a steep bank is in the way in the short game, it is shown from the side with the angle needed to clear it. The box also shows the distance, the height and how far above the edge the shot passes, in bunkers too. You can turn it off in the settings under Screen.",
+      "Shots, bounces, roll, trees, stones, sand, water and the ball in the cup now have real recorded sounds. Woods and hybrids, wedges, chips and putts each have their own sound.",
+      "The ball trace follows the ball all the way, through bounces and roll, until it comes to rest.",
+      "The picture no longer stutters when the next hole begins.",
+      "The round statistics are easier to read: the round and your earlier rounds have a column each, with the percentage next to the number of hits. The whole line under the course name in the history is now visible, including who won.",
+      "See how long the R10 battery will last, next to the percentage. Turn it on in the settings under Launch monitor.",
+      "Everything in the settings that can be turned on and off has its own console command, such as batterypercentage false. Type settings to see them all.",
+      "Under Players, Graph shows how the handicap has gone up and down, with a point for every round that counts. Point at one to see the round and click to open it. Choose All players to compare everyone in the same graph."
+    ],
+    "portable": "Golfsimulator-Portable.zip",
+    "portable_size": 104055864
+  },
+  {
     "version": "0.9.18",
     "label": "0.9.18 beta",
     "beta": true,
@@ -18,9 +59,7 @@
       "When a course has been corrected and holes have changed places, older rounds and replays are shown on the right hole, and a round in progress can be finished.",
       "Every course now has a scorecard with the hole lengths from each tee, par, stroke index, course rating and slope. Press Scorecard when you have chosen a course. During a round the scorecard also shows the hole lengths, and The course has the full card. It says what comes from the club or the map and what is estimated.",
       "Par on Augusta's holes 7 and 8 had been swapped. Hole 7 is now par 4 and hole 8 par 5."
-    ],
-    "portable": "Golfsimulator-Portable.zip",
-    "portable_size": 104597014
+    ]
   },
   {
     "version": "0.9.17",
